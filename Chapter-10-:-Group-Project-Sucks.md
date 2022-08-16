@@ -12,7 +12,7 @@
 the job of a team leader or project manager is to make sure everyone is taking part in the project so you don't end up doing all the work while the rest are sleeping.
 
 ### Strength and weaknesses
-use some time to find out what people are good at there might be someone in your group that excels at one thing fx coding while he might be really bad at writting documentation pair person with someone in your group who is good at their strength and vise versa
+use some time to find out what people are good at there might be someone in your group that excels at one thing FX. coding while he might be really bad at writting documentation pair person with someone in your group who is good at their strength and vise versa
 
 
 ## Tools
