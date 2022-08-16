@@ -9,4 +9,3 @@ Welcome to the Studieteknik wiki!
 * #### [Blockquotes](https://github.com/LoQhu/Studieteknik/wiki/Blockquotes)
 * #### [Lists(You mean like this?)](https://github.com/LoQhu/Studieteknik/wiki/Lists)
 * #### [Paragraphs](https://github.com/LoQhu/Studieteknik/wiki/Paragraphs)
-#### [Kanban Board](https://github.com/users/LoQhu/projects/1/views/1)
