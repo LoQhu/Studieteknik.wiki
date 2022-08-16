@@ -1,5 +1,6 @@
 Welcome to the Studieteknik wiki!
 # Studieteknik
+#### [Kanban Board](https://github.com/users/LoQhu/projects/1/views/1)
 ### Målepinde : [Se målepinde](https://github.com/LoQhu/Studieteknik/wiki/M%C3%A5lepinde)
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
 * #### [**Bold** and _Italic_](https://github.com/LoQhu/Studieteknik/wiki/BoldAndItalic)
