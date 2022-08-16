@@ -8,7 +8,7 @@
 ##  How to improve group project workflow
 
 ### the first meeting
-during your groups first meeting make sure everyone knows what tools your gonna be using to keep track of tasks completion where you save files and where to communicate.
+during your groups first meeting make sure everyone knows what tools your gonna be using to keep track of task completion where you save files and where to communicate.
 
 ### Appoint a team leader
 
