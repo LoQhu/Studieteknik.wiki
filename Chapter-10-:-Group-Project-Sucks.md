@@ -12,10 +12,10 @@
 the job of a team leader or project manager is to make sure everyone is taking part in the project so you don't end up doing all the work while the rest are sleeping.
 ### have an editor
 
-have an editor the job of your editor is to make sure whenever one of you finished a part of the project it gets nicely put together with the other parts of the project if you have an editor you wont run into the usual situation of having to make everything fit together in the last 10 minutes
+have an editor the job of your editor is to make sure whenever one of you finishes apart of the project it gets nicely put together with the other parts of the project if you have an editor you wont run into the usual situation of having to make everything fit together in the last 10 minutes
 
 ### Strength and weaknesses
-use some time to find out what people are good at there might be someone in your group that excels at one thing FX. coding while he might be really bad at writting documentation pair person with someone in your group who is good at their strength and vise versa
+use some time to find out what people are good at there might be someone in your group that excels at one thing FX. coding while he might be really bad at writing documentation pair person with someone in your group who is good at their weakness and vise versa.
 
 
 ## Tools
