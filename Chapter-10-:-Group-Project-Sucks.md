@@ -7,8 +7,9 @@
 
 
 
-## Appoint a team leader
-
+##  How to improve group project workflow
+### Appoint a team leader
+the job of a team leader or project manager is to make sure everyone is taking part in the project so you don't end up doing all the work while the rest are sleeping.
 
 
 ## Tools
