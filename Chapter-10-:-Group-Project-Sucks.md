@@ -22,6 +22,10 @@ use some time to find out what people are good at there might be someone in your
 
 [Trello](https://trello.com/b/Tk3RRXrD/example)
 
+Trello can be used to make boards and lists to track total completion of a project and is a great way for your team to check how far everyone has gotten another benefit to trello is that it can be linked with the tool coming after it so the team leader can be notified whenever something is complete
+
+
+
 ### Slack
 A site used to communicate via chat rooms where the project manager can be notified of when one of the tasks are done on Trello and moved to the done list.
 
