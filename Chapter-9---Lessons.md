@@ -21,3 +21,26 @@ A more traditional research paper on the other hand has to extrapoalte new concl
 >By developing a focus, you’re giving yourself direction with your research. It’ll also  help  you  to stay  on-point  later  when  you’re  writing.  My  friend  Ransom Patterson  mentioned  in  a  guest  post  on  [CIG](https://collegeinfogeek.com/)  that  many  students  make  the mistake of not having a clear point when writing their papers; you want to make sure you don’t make this mistake.
 
 ### Conduct Better Research
+This subchapter in essense boils down to 3 things, define  your main thesis, figure out what questions needs to be answered to support your thesis, aquire sources partaining to those questions.  
+How many sources? well that depends.  
+Generally speaking you'll want at least 2 sources that support your main questions, any auxiliary questions can generally do with fewer sources.  
+The chapter gives a decent routine/ flowchart to use so as to not get stuck finding endless sources:
+
+>1. Find sources  
+>2. Make personal copies of all sources  
+>3. Annotate the material  
+>4. Decide if you’re done
+
+Also, use [Wikipedia !!](https://en.wikipedia.org/wiki/Main_Page) The site has rather stringent standards for sourcing of their articles, and those sources are conviniently right at the bottom of each articles page - use em
+
+### Write an awful first draft
+Nice and simple; just write, don't give a damn about spelling or punctiation. Or even if your sentances make sense, writing something and going back to edit it later is better than sitting for two hours unable to get a single charecter on the page. The chapter uses a quote atributed to Earnest Hemmingway.   
+>“Write drunk; edit sober.”  
+
+### Edit ruthlessly
+Another quite simple idea really. Once you have written your utterly terrible first draft, go back over it _(Ideally with the aid of an outside friendly proofreader)_ and change the parts that are either too wordy, wrong, or otherwise doesn't mesh with the narative flow of your paper - remember, even if it's a scientific paper, someone still has to **_read_** it.
+The chapter also uses a quote freom Stepehn King  
+>“Kill your darlings, kill your darlings, even when it breaks your egocentric little scribbler’s heart, kill your darlings.”  
+Take this quote to mean, if what you wrote is bad, or even just _"not good"_. Cut it out, if you are in the unfortunate position of writing a school paper where there is an arbitrary and idiotic minimum requirement, keep some of your less good points to put back in if your main points don't fill out the absolute bullshit min req
+
+[Home](https://github.com/LoQhu/Studieteknik/wiki)
