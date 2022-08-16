@@ -5,12 +5,15 @@
 * How to improve group project workflow
 * Tools that can be used for improving workflow
 
-
-
-
 ##  How to improve group project workflow
+
+### the first meeting
+during your groups first meeting make sure everyone knows what tools your gonna be using to keep track of tasks completion where you save files and where to communicate.
+
 ### Appoint a team leader
+
 the job of a team leader or project manager is to make sure everyone is taking part in the project so you don't end up doing all the work while the rest are sleeping.
+
 ### have an editor
 
 have an editor the job of your editor is to make sure whenever one of you finishes apart of the project it gets nicely put together with the other parts of the project if you have an editor you wont run into the usual situation of having to make everything fit together in the last 10 minutes
