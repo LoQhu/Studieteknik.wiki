@@ -36,4 +36,6 @@ Trello can be used to make boards and lists to track total completion of a proje
 ### GoogleDocs
 Usefull for sharing files and documents that you can grant your team access to.
 
+[Home](https://github.com/LoQhu/Studieteknik/wiki)
+
 [SlackIMG]: https://github.com/LoQhu/Studieteknik/wiki/SlackIMG
