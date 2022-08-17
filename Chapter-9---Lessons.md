@@ -33,6 +33,8 @@ The chapter gives a decent routine/ flowchart to use so as to not get stuck find
 
 Also, use [Wikipedia !!](https://en.wikipedia.org/wiki/Main_Page) The site has rather stringent standards for sourcing of their articles, and those sources are conviniently right at the bottom of each articles page - use em
 
+Now lastly, this is sliiiightly irrelevant to programming, but we still do research sometimes and do need to check our [sources][StackOverFlow] too
+
 ### Write an awful first draft
 Nice and simple; just write, don't give a damn about spelling or punctiation. Or even if your sentances make sense, writing something and going back to edit it later is better than sitting for two hours unable to get a single charecter on the page. The chapter uses a quote atributed to Earnest Hemmingway.   
 >“Write drunk; edit sober.”  
@@ -46,3 +48,4 @@ Take this quote to mean, if what you wrote is bad, or even just _"not good"_. Cu
 [Home](https://github.com/LoQhu/Studieteknik/wiki)
 
 [BrainDump]: https://github.com/LoQhu/Studieteknik/wiki/BrainDumpIMG
+[StackOverFlow]: https://github.com/LoQhu/Studieteknik/wiki/StackOverFlowIMG
