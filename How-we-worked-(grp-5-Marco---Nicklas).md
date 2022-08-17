@@ -1,0 +1,1 @@
+In short, we each read a chapter and made a minipresentation
