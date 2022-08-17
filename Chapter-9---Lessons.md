@@ -8,7 +8,7 @@
 * Edit Ruthlessly
 
 ### Do a brain dump  
-This should be understood to be an [unordered scattering](BrainDump) of of all the information and questions you might have on the subject of your writing.  
+This should be understood to be an unordered scattering of of all the information and questions you might have on the subject of your writing.  
 Additionaly you should also consider sources you know of that might be useful to research
 One example of a tool that might work in a brain dump would be an unordered [Mind map](https://en.wikipedia.org/wiki/Mind_map)
 
