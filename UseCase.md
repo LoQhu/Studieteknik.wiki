@@ -3,9 +3,9 @@
 Here needs some text describing the individual cases in detail
 
 #### Search for student
-
+ Actor: User
  1. User presses 1.
- 2. User enters student name.
+ 2. User enters students name.
  3. User gets list of students and subjects.
 
   User presses 8 nothing happens.
