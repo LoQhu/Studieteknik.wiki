@@ -10,4 +10,4 @@
   This image is when the user has entered a valid search, it contains a heading with the complete search query (search type, search text)
 
 ![Bad result](https://user-images.githubusercontent.com/17495272/185341461-01fc9efe-49ec-4d68-b5a6-11d86b89c39c.png)  
-  This image 
+  This image is shown if there has been an error, either if the user has entered an invalid search term or some other error has ocurred. It contains a header with an error code, a text firld with en error text, and a button to go back to the main screen
