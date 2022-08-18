@@ -3,14 +3,14 @@
 Here needs some text describing the individual cases in detail
 
 #### Search for student
- Actor: User
+  Actor: User
  1. User presses 1.
  2. User enters students name.
  3. User gets list of students and subjects.
   Actor: User
  1. User presses 8 nothing happens.
  2. Menu Resets
- Actor: User
+  Actor: User
  1. User presses 1.
  2. User enters name wrong.
  3. No Result.
