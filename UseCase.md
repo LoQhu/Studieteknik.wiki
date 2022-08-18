@@ -7,15 +7,22 @@ Here needs some text describing the individual cases in detail
  1. User presses 1.
  2. User enters students name.
  3. User gets list of students and subjects.
-
-  User presses 8 nothing happens.
-  User enters student name wrong.
-  Error message.
- 
+  Actor: User
+ 1. User presses 8 nothing happens.
+ 2. Menu Resets
+ Actor: User
+ 1. User presses 1.
+ 2. User enters name wrong.
+ 3. No Result.
 
 #### Search for teacher
  
-  
+  Repeat of previous flow
+
+#### Search for subject
+
+  Repeat of previous flow
+
 
 
 [Home](https://github.com/LoQhu/Studieteknik/wiki)
