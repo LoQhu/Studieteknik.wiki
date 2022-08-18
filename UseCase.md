@@ -2,13 +2,13 @@
 
 Here needs some text describing the individual cases in detail
 
-* Search for student
+#### Search for student
 
-pressing 1 will open the search for a student field in which you can write a students name Type the full name of the student and press enter this will show the students name, which subjects he or she attends and the teacher in that subject.
+  Pressing 1 will open the search for a student field in which you can write a students name Type the full name of the student and press enter this will show the students name, which subjects he or she attends and the teacher in that subject.
 
-* search for teacher
+#### Search for teacher
  
-pressing 2 will open the search for teacher field in which you search for the teachers name after pressing enter each subject that teacher instructs in along with students attending said subjects will be displayed on the screen.
+  Pressing 2 will open the search for teacher field in which you search for the teachers name after pressing enter each subject that teacher instructs in along with students attending said subjects will be displayed on the screen.
 
 
 [Home](https://github.com/LoQhu/Studieteknik/wiki)
