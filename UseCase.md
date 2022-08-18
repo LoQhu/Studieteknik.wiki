@@ -4,9 +4,9 @@ Here needs some text describing the individual cases in detail
 
 #### Search for student
 
-  User presses 1.
-  User enters student name.
-  User gets list of students and subjects.
+ 1. User presses 1.
+ 2. User enters student name.
+ 3. User gets list of students and subjects.
 
   User presses 8 nothing happens.
   User enters student name wrong.
