@@ -23,3 +23,7 @@ Welcome to the Studieteknik wiki!
 ### _10 steps to earning AWESOME grades (While studying less)_
 * [Chapter 9](https://github.com/LoQhu/Studieteknik/wiki/Chapter-9---Lessons)
 * [Chapter 10](https://github.com/LoQhu/Studieteknik/wiki/Chapter-10-:-Group-Project-Sucks)
+
+### UML
+* [Use case](UseCase)
+* [Wireframe](WireFrame)
